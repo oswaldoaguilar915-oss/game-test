@@ -1,0 +1,6 @@
+CHEEMS PACMAN - proyecto Android (WebView)
+1. Instala Android Studio (gratis) en tu PC.
+2. File > Open > elige esta carpeta y espera el "Gradle sync".
+3. Build > Build Bundle(s)/APK(s) > Build APK(s).
+4. El APK queda en app/build/outputs/apk/debug/app-debug.apk. Pasalo al telefono e instalalo.
+El juego vive en app/src/main/assets/index.html.
